@@ -52,7 +52,7 @@
           "day_volume": 16024,
           "avg_20d": 2273,
           "max_allowed": 568,
-          "source": "nasdaq"
+          "source": "yahoo"
         },
         {
           "date": "2025-10-27",
@@ -4616,7 +4616,7 @@
       "utilization_pct": 99.0
     }
   ],
-  "last_updated": "2026-11-28T00:11:52.681447+00:00",
+  "last_updated": "2026-12-01T07:12:10.875160+00:00",
   "current_price": 240.0,
   "programs": [
     {
@@ -4723,6 +4723,11 @@
         "date": "2026-11-28",
         "price": 99.0,
         "nasdaq_ts": "2026-11-27 17:00:00 CET"
+      },
+      {
+        "date": "2026-12-01",
+        "price": 99.0,
+        "nasdaq_ts": ""
       }
     ],
     "DK0006355961": [
@@ -4800,6 +4805,11 @@
         "date": "2026-11-28",
         "price": 99.0,
         "nasdaq_ts": "2026-11-27 17:00:00 CET"
+      },
+      {
+        "date": "2026-12-01",
+        "price": 99.0,
+        "nasdaq_ts": ""
       }
     ]
   },
