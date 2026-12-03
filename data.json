@@ -30,7 +30,7 @@
   "program_max": 30000000,
   "program_start": "2025-10-24",
   "program_end": "2026-10-23",
-  "last_page_index": 162,
+  "last_page_index": 163,
   "announcements": [
     {
       "announcement_date": "2025-10-31",
@@ -66,7 +66,7 @@
           "day_volume": 3452,
           "avg_20d": 3044,
           "max_allowed": 761,
-          "source": "nasdaq"
+          "source": "yahoo"
         },
         {
           "date": "2025-10-29",
@@ -4614,10 +4614,98 @@
       "avg_volume_20d": 1297,
       "buyback_pct_of_volume": 34.0,
       "utilization_pct": 99.0
+    },
+    {
+      "uid": "fed-oam-400003123",
+      "announcement_date": "2026-12-03",
+      "source": "finanstilsynet",
+      "source_url": "https://saesappublicprd.blob.core.windows.net/stc-public-submissions/2026/12/SUBMISSION-4fde1471eb3d700890440ac48d9a8b26/documents/Meddelelse nr 63 i 2026 aktietilbagekøbsprogram-da.pdf",
+      "period_start": "2026-11-27",
+      "period_end": "2026-12-03",
+      "week_shares": 1323,
+      "week_amount": 317514,
+      "week_avg_price": 239.9955,
+      "acc_shares": 13370,
+      "acc_amount": 3114614,
+      "program_id": 3,
+      "daily_transactions": [
+        {
+          "date": "2026-11-27",
+          "shares": 285,
+          "avg_price": 240.0,
+          "amount": 68400
+        },
+        {
+          "date": "2026-11-30",
+          "shares": 300,
+          "avg_price": 240.0,
+          "amount": 72000
+        },
+        {
+          "date": "2026-12-01",
+          "shares": 355,
+          "avg_price": 240.0,
+          "amount": 85200
+        },
+        {
+          "date": "2026-12-02",
+          "shares": 3,
+          "avg_price": 238.0,
+          "amount": 714
+        },
+        {
+          "date": "2026-12-03",
+          "shares": 380,
+          "avg_price": 240.0,
+          "amount": 91200
+        }
+      ],
+      "market_volume": 10213,
+      "max_allowed_week": 1709,
+      "daily_volume_detail": [
+        {
+          "date": "2026-11-27",
+          "day_volume": 1089,
+          "avg_20d": 1150,
+          "max_allowed": 287,
+          "source": "nasdaq"
+        },
+        {
+          "date": "2026-11-30",
+          "day_volume": 5192,
+          "avg_20d": 1204,
+          "max_allowed": 301,
+          "source": "nasdaq"
+        },
+        {
+          "date": "2026-12-01",
+          "day_volume": 1831,
+          "avg_20d": 1435,
+          "max_allowed": 359,
+          "source": "nasdaq"
+        },
+        {
+          "date": "2026-12-02",
+          "day_volume": 20,
+          "avg_20d": 1525,
+          "max_allowed": 381,
+          "source": "nasdaq"
+        },
+        {
+          "date": "2026-12-03",
+          "day_volume": 2081,
+          "avg_20d": 1523,
+          "max_allowed": 381,
+          "source": "nasdaq"
+        }
+      ],
+      "avg_volume_20d": 1367,
+      "buyback_pct_of_volume": 13.0,
+      "utilization_pct": 77.4
     }
   ],
-  "last_updated": "2026-12-02T14:02:56.924350+00:00",
-  "current_price": 238.0,
+  "last_updated": "2026-12-03T18:25:03.541011+00:00",
+  "current_price": 240.0,
   "programs": [
     {
       "id": 1,
@@ -4733,6 +4821,11 @@
         "date": "2026-12-02",
         "price": 99.0,
         "nasdaq_ts": ""
+      },
+      {
+        "date": "2026-12-03",
+        "price": 99.0,
+        "nasdaq_ts": "2026-12-03 17:00:00 CET"
       }
     ],
     "DK0006355961": [
@@ -4820,6 +4913,11 @@
         "date": "2026-12-02",
         "price": 99.15,
         "nasdaq_ts": ""
+      },
+      {
+        "date": "2026-12-03",
+        "price": 99.15,
+        "nasdaq_ts": "2026-12-03 17:00:00 CET"
       }
     ]
   },
