@@ -30,7 +30,7 @@
   "program_max": 30000000,
   "program_start": "2025-10-24",
   "program_end": "2026-10-23",
-  "last_page_index": 164,
+  "last_page_index": 165,
   "announcements": [
     {
       "announcement_date": "2025-10-31",
@@ -4783,9 +4783,97 @@
       "avg_volume_20d": 1443,
       "buyback_pct_of_volume": 43.6,
       "utilization_pct": 78.8
+    },
+    {
+      "uid": "fed-oam-400003675",
+      "announcement_date": "2026-12-18",
+      "source": "finanstilsynet",
+      "source_url": "https://saesappublicprd.blob.core.windows.net/stc-public-submissions/2026/12/SUBMISSION-825f8e69899b783cac044d155dfdfcea/documents/Meddelelse nr 66 i 2026 aktietilbagekøbsprogram-da.pdf",
+      "period_start": "2026-12-11",
+      "period_end": "2026-12-17",
+      "week_shares": 1600,
+      "week_amount": 383040,
+      "week_avg_price": 239.4,
+      "acc_shares": 16392,
+      "acc_amount": 3838930,
+      "program_id": 3,
+      "daily_transactions": [
+        {
+          "date": "2026-12-11",
+          "shares": 340,
+          "avg_price": 238.0,
+          "amount": 80920
+        },
+        {
+          "date": "2026-12-14",
+          "shares": 325,
+          "avg_price": 239.96,
+          "amount": 77988
+        },
+        {
+          "date": "2026-12-15",
+          "shares": 320,
+          "avg_price": 240.0,
+          "amount": 76800
+        },
+        {
+          "date": "2026-12-16",
+          "shares": 310,
+          "avg_price": 240.0,
+          "amount": 74400
+        },
+        {
+          "date": "2026-12-17",
+          "shares": 305,
+          "avg_price": 239.12,
+          "amount": 72932
+        }
+      ],
+      "market_volume": 5433,
+      "max_allowed_week": 1616,
+      "daily_volume_detail": [
+        {
+          "date": "2026-12-11",
+          "day_volume": 3592,
+          "avg_20d": 1370,
+          "max_allowed": 342,
+          "source": "yahoo"
+        },
+        {
+          "date": "2026-12-14",
+          "day_volume": 439,
+          "avg_20d": 1319,
+          "max_allowed": 330,
+          "source": "yahoo"
+        },
+        {
+          "date": "2026-12-15",
+          "day_volume": 553,
+          "avg_20d": 1298,
+          "max_allowed": 325,
+          "source": "yahoo"
+        },
+        {
+          "date": "2026-12-16",
+          "day_volume": 346,
+          "avg_20d": 1243,
+          "max_allowed": 311,
+          "source": "yahoo"
+        },
+        {
+          "date": "2026-12-17",
+          "day_volume": 503,
+          "avg_20d": 1230,
+          "max_allowed": 308,
+          "source": "yahoo"
+        }
+      ],
+      "avg_volume_20d": 1292,
+      "buyback_pct_of_volume": 29.4,
+      "utilization_pct": 99.0
     }
   ],
-  "last_updated": "2026-12-17T20:44:56.377118+00:00",
+  "last_updated": "2026-12-18T20:46:41.880261+00:00",
   "current_price": 238.0,
   "programs": [
     {
