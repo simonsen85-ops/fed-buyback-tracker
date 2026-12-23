@@ -30,7 +30,7 @@
   "program_max": 30000000,
   "program_start": "2025-10-24",
   "program_end": "2026-10-23",
-  "last_page_index": 165,
+  "last_page_index": 166,
   "announcements": [
     {
       "announcement_date": "2025-10-31",
@@ -4871,9 +4871,71 @@
       "avg_volume_20d": 1292,
       "buyback_pct_of_volume": 29.4,
       "utilization_pct": 99.0
+    },
+    {
+      "uid": "fed-oam-400003891",
+      "announcement_date": "2026-12-23",
+      "source": "finanstilsynet",
+      "source_url": "https://saesappublicprd.blob.core.windows.net/stc-public-submissions/2026/12/SUBMISSION-08074663ce16f8e3e93ed0fabcdb2a83/documents/Meddelelse nr 67 i 2026 aktietilbagekøbsprogram-da.pdf",
+      "period_start": "2026-12-21",
+      "period_end": "2026-12-23",
+      "week_shares": 960,
+      "week_amount": 229040,
+      "week_avg_price": 238.5833,
+      "acc_shares": 17352,
+      "acc_amount": 4067970,
+      "program_id": 3,
+      "daily_transactions": [
+        {
+          "date": "2026-12-21",
+          "shares": 280,
+          "avg_price": 240.0,
+          "amount": 67200
+        },
+        {
+          "date": "2026-12-22",
+          "shares": 315,
+          "avg_price": 238.0,
+          "amount": 74970
+        },
+        {
+          "date": "2026-12-23",
+          "shares": 365,
+          "avg_price": 238.0,
+          "amount": 86870
+        }
+      ],
+      "market_volume": 10507,
+      "max_allowed_week": 963,
+      "daily_volume_detail": [
+        {
+          "date": "2026-12-21",
+          "day_volume": 3848,
+          "avg_20d": 1123,
+          "max_allowed": 281,
+          "source": "yahoo"
+        },
+        {
+          "date": "2026-12-22",
+          "day_volume": 4375,
+          "avg_20d": 1265,
+          "max_allowed": 316,
+          "source": "yahoo"
+        },
+        {
+          "date": "2026-12-23",
+          "day_volume": 2284,
+          "avg_20d": 1465,
+          "max_allowed": 366,
+          "source": "yahoo"
+        }
+      ],
+      "avg_volume_20d": 1284,
+      "buyback_pct_of_volume": 9.1,
+      "utilization_pct": 99.7
     }
   ],
-  "last_updated": "2026-12-22T21:40:12.457619+00:00",
+  "last_updated": "2026-12-23T21:30:21.374523+00:00",
   "current_price": 238.0,
   "programs": [
     {
