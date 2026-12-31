@@ -4933,9 +4933,71 @@
       "avg_volume_20d": 1284,
       "buyback_pct_of_volume": 9.1,
       "utilization_pct": 99.7
+    },
+    {
+      "uid": "fed-oam-400004013",
+      "announcement_date": "2026-12-31",
+      "source": "finanstilsynet",
+      "source_url": "https://saesappublicprd.blob.core.windows.net/stc-public-submissions/2026/12/SUBMISSION-2f821a93230de7762d903ea553137d98/documents/Meddelelse nr 68 i 2026 aktietilbagekøbsprogram-da.pdf",
+      "period_start": "2026-12-28",
+      "period_end": "2026-12-30",
+      "week_shares": 736,
+      "week_amount": 176248,
+      "week_avg_price": 239.4674,
+      "acc_shares": 18088,
+      "acc_amount": 4244218,
+      "program_id": 3,
+      "daily_transactions": [
+        {
+          "date": "2026-12-28",
+          "shares": 196,
+          "avg_price": 238.0,
+          "amount": 46648
+        },
+        {
+          "date": "2026-12-29",
+          "shares": 270,
+          "avg_price": 240.0,
+          "amount": 64800
+        },
+        {
+          "date": "2026-12-30",
+          "shares": 270,
+          "avg_price": 240.0,
+          "amount": 64800
+        }
+      ],
+      "market_volume": 1723,
+      "max_allowed_week": 1114,
+      "daily_volume_detail": [
+        {
+          "date": "2026-12-28",
+          "day_volume": 289,
+          "avg_20d": 1513,
+          "max_allowed": 378,
+          "source": "yahoo"
+        },
+        {
+          "date": "2026-12-29",
+          "day_volume": 427,
+          "avg_20d": 1489,
+          "max_allowed": 372,
+          "source": "yahoo"
+        },
+        {
+          "date": "2026-12-30",
+          "day_volume": 1007,
+          "avg_20d": 1456,
+          "max_allowed": 364,
+          "source": "yahoo"
+        }
+      ],
+      "avg_volume_20d": 1486,
+      "buyback_pct_of_volume": 42.7,
+      "utilization_pct": 66.1
     }
   ],
-  "last_updated": "2026-12-30T23:49:52.933439+00:00",
+  "last_updated": "2026-12-31T22:07:05.325595+00:00",
   "current_price": 238.0,
   "programs": [
     {
